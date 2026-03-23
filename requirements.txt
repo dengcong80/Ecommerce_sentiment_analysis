@@ -1,0 +1,42 @@
+ 电商网站的评论文本分析项目
+ 自动化分析用户体验评论，识别评论者对商品的满意度
+ 清晰了56万+条评论观察数据，构建了词项-文档关联矩阵，并在Python中创建了词云进行分析
+ 对评论推荐性和有用性之间的关系进行了探索性数据分析
+ 应用N-Gram和TF-IDF方法对文本进行向量化，并构建预测性逻辑回归和随机森林模型
+ 以AUC为衡量指标，通过交叉验证和测试，获得了0.96的准确率
+
+ ecommerce_review_analysis/
+│
+├── data/                          # 原始数据 & 清洗后数据
+│   ├── raw_reviews.csv            # 原始数据（示例）
+│   └── cleaned_reviews.parquet    # 清洗后数据（推荐用 parquet 提速）
+│
+├── models/                        # 模型与向量化器保存目录
+│   ├── tfidf_vectorizer.pkl
+│   ├── lr_model.pkl
+│   └── rf_model.pkl
+│
+├── src/
+│   ├── __init__.py                # 使 src 成为包
+│   │
+│   ├── config.py                  # 全局配置（路径、参数）
+│   │
+│   ├── data_loader.py             # 数据加载与初步清洗
+│   ├── text_cleaner.py            # 文本清洗核心函数
+│   ├── eda.py                     # EDA + 词云生成
+│   │
+│   ├── feature_engineering.py     # TF-IDF / N-Gram 向量化
+│   │
+│   ├── model_trainer.py           # 模型训练 + CV + 评估
+│   ├── model_tuner.py             # 超参调优（可选）
+│   │
+│   ├── predictor.py               # 预测接口（对外调用）
+│   │
+│   └── utils.py                   # 工具函数（如绘图、日志等）
+│
+├── notebooks/                     # Jupyter 分析报告（可选）
+│   └── exploratory_analysis.ipynb
+│
+├── requirements.txt
+├── main.py                        # 主入口：串联全流程（用于一键运行）
+└── README.md

@@ -1,0 +1,1001 @@
+﻿review_id,review_text,rating,helpful_yes,helpful_total,recommended
+R000001,Very pleased with this purchase. Works great! (Review #1),5,25,31,1
+R000002,Love it! Great design and functionality. (Review #2),5,25,28,1
+R000003,Best purchase I've made this year. Worth every penny! (Review #3),4,6,29,1
+R000004,Very poor quality. Fell apart within a week. (Review #4),1,11,15,0
+R000005,Poor build quality. Would not buy again. (Review #5),1,10,20,0
+R000006,Amazing product! Fast delivery and well packaged. (Review #6),4,19,37,1
+R000007,Excellent! No complaints at all. Very happy! (Review #7),5,7,13,1
+R000008,Perfect! Exactly what I was looking for. (Review #8),4,29,30,1
+R000009,Great quality and fast shipping. Highly recommend! (Review #9),5,19,25,1
+R000010,Terrible customer service and poor product quality. (Review #10),1,13,13,0
+R000011,Superb product with excellent customer service. (Review #11),5,10,31,1
+R000012,Great value! Works better than expected. (Review #12),5,6,15,1
+R000013,Fair quality. Nothing to write home about. (Review #13),3,7,13,0
+R000014,Superb product with excellent customer service. (Review #14),5,17,34,1
+R000015,Excellent build quality and very durable. (Review #15),4,19,31,1
+R000016,Perfect! Exactly what I was looking for. (Review #16),5,5,12,1
+R000017,Love it! Great design and functionality. (Review #17),4,12,14,1
+R000018,Horrible experience. Product stopped working immediately. (Review #18),3,9,17,0
+R000019,Moderate quality. Acceptable for the price. (Review #19),3,9,10,0
+R000020,Amazing value for money. Very satisfied with my purchase. (Review #20),5,12,33,1
+R000021,Product is okay. Nothing special but works. (Review #21),3,4,8,0
+R000022,"It's fine. Not great, not terrible. (Review #22)",3,2,6,0
+R000023,Great product at a reasonable price. (Review #23),5,13,27,1
+R000024,Fantastic product! Exceeded my expectations completely. (Review #24),5,23,29,1
+R000025,Excellent product! Works perfectly as described. (Review #25),5,27,33,1
+R000026,Love it! Great design and functionality. (Review #26),4,17,23,1
+R000027,Great quality and fast shipping. Highly recommend! (Review #27),5,29,33,1
+R000028,Decent product for the price. (Review #28),3,7,17,0
+R000029,Perfect! Exactly what I was looking for. (Review #29),5,5,31,1
+R000030,Excellent! No complaints at all. Very happy! (Review #30),5,7,12,1
+R000031,Very happy with this purchase. Great features! (Review #31),5,5,28,1
+R000032,Average product. Could be better. (Review #32),3,9,16,0
+R000033,Horrible product. Do not recommend to anyone. (Review #33),1,9,12,0
+R000034,Perfect! Exactly what I was looking for. (Review #34),5,21,25,1
+R000035,Perfect fit and excellent quality. Very satisfied! (Review #35),4,6,7,1
+R000036,Amazing value for money. Very satisfied with my purchase. (Review #36),5,5,23,1
+R000037,Poor build quality. Would not buy again. (Review #37),1,5,8,0
+R000038,Perfect fit and excellent quality. Very satisfied! (Review #38),5,28,32,1
+R000039,Very poor quality. Fell apart within a week. (Review #39),1,14,14,0
+R000040,Outstanding quality! Will definitely buy again. (Review #40),5,7,26,1
+R000041,Excellent product! Works perfectly as described. (Review #41),4,7,25,1
+R000042,Perfect! Exactly what I was looking for. (Review #42),4,5,22,1
+R000043,Very unsatisfied. Product does not work as advertised. (Review #43),1,8,17,0
+R000044,Amazing product! Fast delivery and well packaged. (Review #44),5,29,32,1
+R000045,Great quality and fast shipping. Highly recommend! (Review #45),5,16,20,1
+R000046,It's okay. Meets basic requirements. (Review #46),3,2,10,0
+R000047,Amazing product! Fast delivery and well packaged. (Review #47),5,24,31,1
+R000048,Absolutely love this product! Exceeded all my expectations. (Review #48),5,15,31,1
+R000049,Outstanding quality! Will definitely buy again. (Review #49),5,7,31,1
+R000050,Cheap and flimsy. Broke on first use. (Review #50),1,1,2,0
+R000051,Not worth it at all. Very poor quality. (Review #51),3,3,3,0
+R000052,Great product at a reasonable price. (Review #52),5,24,31,1
+R000053,Not as described. Very misleading product page. (Review #53),2,0,15,0
+R000054,Wonderful product! Would definitely recommend. (Review #54),5,26,39,1
+R000055,Outstanding quality! Will definitely buy again. (Review #55),5,26,33,1
+R000056,Very disappointed. Not worth the money at all. (Review #56),1,0,14,0
+R000057,Amazing value for money. Very satisfied with my purchase. (Review #57),4,20,38,1
+R000058,Perfect fit and excellent quality. Very satisfied! (Review #58),4,16,29,1
+R000059,"It's fine. Not great, not terrible. (Review #59)",3,5,13,0
+R000060,Product is okay. Nothing special but works. (Review #60),3,7,11,0
+R000061,Absolutely love this product! Exceeded all my expectations. (Review #61),4,25,31,1
+R000062,Best purchase I've made this year. Worth every penny! (Review #62),4,29,38,1
+R000063,Standard product. Does what it should. (Review #63),3,4,11,0
+R000064,Great value! Works better than expected. (Review #64),5,26,32,1
+R000065,Fantastic product! Exceeded my expectations completely. (Review #65),5,21,28,1
+R000066,Very unsatisfied. Product does not work as advertised. (Review #66),2,6,15,0
+R000067,Poor quality product. Would not recommend. (Review #67),1,7,19,0
+R000068,Perfect! Exactly what I was looking for. (Review #68),5,17,36,1
+R000069,Terrible product. Returned immediately. (Review #69),2,11,13,0
+R000070,Great quality and fast shipping. Highly recommend! (Review #70),4,27,32,1
+R000071,Perfect fit and excellent quality. Very satisfied! (Review #71),4,10,24,1
+R000072,Amazing value for money. Very satisfied with my purchase. (Review #72),5,25,36,1
+R000073,Amazing value for money. Very satisfied with my purchase. (Review #73),5,10,22,1
+R000074,Very pleased with this purchase. Works great! (Review #74),5,12,31,1
+R000075,Great value! Works better than expected. (Review #75),5,23,39,1
+R000076,Wonderful product! Would definitely recommend. (Review #76),5,27,36,1
+R000077,Very happy with this purchase. Great features! (Review #77),5,5,5,1
+R000078,Amazing product! Fast delivery and well packaged. (Review #78),4,17,37,1
+R000079,Not as described. Very misleading product page. (Review #79),2,4,6,0
+R000080,Amazing product! Fast delivery and well packaged. (Review #80),4,26,34,1
+R000081,Amazing value for money. Very satisfied with my purchase. (Review #81),4,18,37,1
+R000082,Amazing product! Fast delivery and well packaged. (Review #82),4,20,26,1
+R000083,Amazing value for money. Very satisfied with my purchase. (Review #83),5,14,35,1
+R000084,Very disappointed. Not worth the money at all. (Review #84),1,9,18,0
+R000085,Product is okay. Nothing special but works. (Review #85),3,9,13,0
+R000086,Not worth it at all. Very poor quality. (Review #86),1,6,7,0
+R000087,Excellent! No complaints at all. Very happy! (Review #87),5,22,24,1
+R000088,Terrible quality. Broke after one day of use. (Review #88),3,10,14,0
+R000089,Terrible quality. Broke after one day of use. (Review #89),3,9,19,0
+R000090,Excellent build quality and very durable. (Review #90),4,18,19,1
+R000091,Great value! Works better than expected. (Review #91),5,21,28,1
+R000092,Fantastic product! Exceeded my expectations completely. (Review #92),4,6,12,1
+R000093,Great value! Works better than expected. (Review #93),5,28,31,1
+R000094,Excellent product! Works perfectly as described. (Review #94),4,13,36,1
+R000095,Horrible product. Do not recommend to anyone. (Review #95),2,3,20,0
+R000096,Amazing value for money. Very satisfied with my purchase. (Review #96),4,27,39,1
+R000097,Poor quality product. Would not recommend. (Review #97),1,0,16,0
+R000098,Amazing product! Fast delivery and well packaged. (Review #98),5,17,35,1
+R000099,Highly recommend this to everyone. Top quality! (Review #99),5,23,34,1
+R000100,Great product at a reasonable price. (Review #100),5,24,26,1
+R000101,Amazing product! Fast delivery and well packaged. (Review #101),5,7,18,1
+R000102,Excellent product! Works perfectly as described. (Review #102),5,20,26,1
+R000103,Fantastic product! Exceeded my expectations completely. (Review #103),5,18,22,1
+R000104,Very unsatisfied. Product does not work as advertised. (Review #104),2,14,22,0
+R000105,Poor build quality. Would not buy again. (Review #105),3,5,11,0
+R000106,Superb product with excellent customer service. (Review #106),4,22,23,1
+R000107,Amazing value for money. Very satisfied with my purchase. (Review #107),4,12,27,1
+R000108,Average product. Could be better. (Review #108),3,5,5,0
+R000109,Moderate quality. Acceptable for the price. (Review #109),3,6,9,0
+R000110,Wonderful product! Would definitely recommend. (Review #110),5,26,32,1
+R000111,Wonderful product! Would definitely recommend. (Review #111),4,7,19,1
+R000112,Excellent! No complaints at all. Very happy! (Review #112),4,13,19,1
+R000113,Disappointed with this purchase. Not recommended. (Review #113),1,8,24,0
+R000114,Absolutely love this product! Exceeded all my expectations. (Review #114),4,10,35,1
+R000115,Excellent build quality and very durable. (Review #115),4,25,30,1
+R000116,Works as expected. No complaints. (Review #116),3,5,7,0
+R000117,Cheap and flimsy. Broke on first use. (Review #117),1,0,13,0
+R000118,Absolutely love this product! Exceeded all my expectations. (Review #118),5,26,28,1
+R000119,Moderate quality. Acceptable for the price. (Review #119),3,4,15,0
+R000120,Fair quality. Nothing to write home about. (Review #120),3,7,18,0
+R000121,Superb product with excellent customer service. (Review #121),4,8,33,1
+R000122,Great value! Works better than expected. (Review #122),4,9,17,1
+R000123,Perfect fit and excellent quality. Very satisfied! (Review #123),4,25,28,1
+R000124,Not worth it at all. Very poor quality. (Review #124),1,13,15,0
+R000125,Cheap and flimsy. Broke on first use. (Review #125),1,4,18,0
+R000126,Standard product. Does what it should. (Review #126),3,9,10,0
+R000127,Amazing value for money. Very satisfied with my purchase. (Review #127),4,5,5,1
+R000128,Very pleased with this purchase. Works great! (Review #128),4,25,34,1
+R000129,Perfect fit and excellent quality. Very satisfied! (Review #129),5,6,6,1
+R000130,Outstanding quality! Will definitely buy again. (Review #130),5,9,39,1
+R000131,Poor quality product. Would not recommend. (Review #131),2,4,24,0
+R000132,Standard product. Does what it should. (Review #132),3,4,4,0
+R000133,Very happy with this purchase. Great features! (Review #133),4,23,35,1
+R000134,Terrible quality. Broke after one day of use. (Review #134),2,1,8,0
+R000135,Great quality and fast shipping. Highly recommend! (Review #135),5,7,18,1
+R000136,Poor build quality. Would not buy again. (Review #136),2,13,23,0
+R000137,Amazing product! Fast delivery and well packaged. (Review #137),5,27,31,1
+R000138,Very disappointed. Not worth the money at all. (Review #138),3,6,11,0
+R000139,Very disappointed. Not worth the money at all. (Review #139),1,1,18,0
+R000140,Wonderful product! Would definitely recommend. (Review #140),5,24,32,1
+R000141,Very pleased with this purchase. Works great! (Review #141),5,27,36,1
+R000142,Works as expected. No complaints. (Review #142),3,6,9,0
+R000143,Perfect fit and excellent quality. Very satisfied! (Review #143),5,24,31,1
+R000144,Outstanding quality! Will definitely buy again. (Review #144),5,17,27,1
+R000145,Love it! Great design and functionality. (Review #145),4,29,35,1
+R000146,Love it! Great design and functionality. (Review #146),4,12,15,1
+R000147,Best purchase I've made this year. Worth every penny! (Review #147),5,22,26,1
+R000148,Fantastic product! Exceeded my expectations completely. (Review #148),4,25,30,1
+R000149,Very happy with this purchase. Great features! (Review #149),5,18,19,1
+R000150,Excellent build quality and very durable. (Review #150),5,29,37,1
+R000151,Very unsatisfied. Product does not work as advertised. (Review #151),3,12,12,0
+R000152,Absolutely love this product! Exceeded all my expectations. (Review #152),4,7,21,1
+R000153,Great product at a reasonable price. (Review #153),5,27,34,1
+R000154,Terrible product. Returned immediately. (Review #154),1,2,8,0
+R000155,Terrible product. Returned immediately. (Review #155),2,11,23,0
+R000156,Average product. Could be better. (Review #156),3,4,6,0
+R000157,Amazing value for money. Very satisfied with my purchase. (Review #157),4,11,35,1
+R000158,Poor build quality. Would not buy again. (Review #158),1,12,15,0
+R000159,Fantastic product! Exceeded my expectations completely. (Review #159),5,17,34,1
+R000160,Very pleased with this purchase. Works great! (Review #160),5,19,26,1
+R000161,Highly recommend this to everyone. Top quality! (Review #161),4,13,17,1
+R000162,Great quality and fast shipping. Highly recommend! (Review #162),4,17,22,1
+R000163,Terrible quality. Broke after one day of use. (Review #163),1,4,9,0
+R000164,Amazing product! Fast delivery and well packaged. (Review #164),4,15,38,1
+R000165,It's okay. Meets basic requirements. (Review #165),3,4,6,0
+R000166,Amazing value for money. Very satisfied with my purchase. (Review #166),5,10,11,1
+R000167,Love it! Great design and functionality. (Review #167),5,10,31,1
+R000168,Outstanding quality! Will definitely buy again. (Review #168),5,29,30,1
+R000169,Superb product with excellent customer service. (Review #169),5,17,28,1
+R000170,Excellent product! Works perfectly as described. (Review #170),5,5,24,1
+R000171,Very pleased with this purchase. Works great! (Review #171),5,18,23,1
+R000172,Love it! Great design and functionality. (Review #172),5,17,27,1
+R000173,Outstanding quality! Will definitely buy again. (Review #173),5,14,18,1
+R000174,Highly recommend this to everyone. Top quality! (Review #174),4,12,13,1
+R000175,Amazing value for money. Very satisfied with my purchase. (Review #175),4,13,23,1
+R000176,Outstanding quality! Will definitely buy again. (Review #176),5,21,25,1
+R000177,Poor build quality. Would not buy again. (Review #177),1,4,14,0
+R000178,"It's fine. Not great, not terrible. (Review #178)",3,4,4,0
+R000179,Terrible customer service and poor product quality. (Review #179),3,4,17,0
+R000180,Poor quality product. Would not recommend. (Review #180),1,4,22,0
+R000181,Complete waste of money. Do not buy! (Review #181),1,9,17,0
+R000182,Terrible customer service and poor product quality. (Review #182),1,13,15,0
+R000183,Terrible quality. Broke after one day of use. (Review #183),2,14,14,0
+R000184,Absolutely love this product! Exceeded all my expectations. (Review #184),5,6,19,1
+R000185,Superb product with excellent customer service. (Review #185),5,23,28,1
+R000186,It's okay. Meets basic requirements. (Review #186),3,4,11,0
+R000187,Terrible! Would give zero stars if I could. (Review #187),2,12,12,0
+R000188,Perfect! Exactly what I was looking for. (Review #188),5,10,34,1
+R000189,Amazing value for money. Very satisfied with my purchase. (Review #189),5,5,8,1
+R000190,Fantastic product! Exceeded my expectations completely. (Review #190),5,14,14,1
+R000191,Excellent build quality and very durable. (Review #191),4,8,20,1
+R000192,Very pleased with this purchase. Works great! (Review #192),5,9,37,1
+R000193,Highly recommend this to everyone. Top quality! (Review #193),5,23,26,1
+R000194,Love it! Great design and functionality. (Review #194),5,24,34,1
+R000195,Fair quality. Nothing to write home about. (Review #195),3,7,12,0
+R000196,Very pleased with this purchase. Works great! (Review #196),4,15,26,1
+R000197,Fair quality. Nothing to write home about. (Review #197),3,7,8,0
+R000198,Very bad quality. Money wasted. (Review #198),2,10,21,0
+R000199,Amazing product! Fast delivery and well packaged. (Review #199),5,28,32,1
+R000200,Cheap materials. Broke very easily. (Review #200),2,14,23,0
+R000201,Wonderful product! Would definitely recommend. (Review #201),5,12,20,1
+R000202,It's okay. Meets basic requirements. (Review #202),3,2,15,0
+R000203,Great product at a reasonable price. (Review #203),4,27,35,1
+R000204,Wonderful product! Would definitely recommend. (Review #204),5,25,39,1
+R000205,Very happy with this purchase. Great features! (Review #205),4,29,33,1
+R000206,Poor quality product. Would not recommend. (Review #206),1,8,18,0
+R000207,It's okay. Meets basic requirements. (Review #207),3,3,4,0
+R000208,"It's fine. Not great, not terrible. (Review #208)",3,7,14,0
+R000209,Excellent! No complaints at all. Very happy! (Review #209),5,28,28,1
+R000210,Love it! Great design and functionality. (Review #210),5,22,38,1
+R000211,Excellent! No complaints at all. Very happy! (Review #211),5,24,29,1
+R000212,Fair quality. Nothing to write home about. (Review #212),3,2,8,0
+R000213,Excellent build quality and very durable. (Review #213),5,23,39,1
+R000214,Amazing product! Fast delivery and well packaged. (Review #214),5,22,22,1
+R000215,Very bad quality. Money wasted. (Review #215),2,5,21,0
+R000216,Outstanding quality! Will definitely buy again. (Review #216),5,8,8,1
+R000217,Perfect! Exactly what I was looking for. (Review #217),5,14,23,1
+R000218,Average quality. Gets the job done. (Review #218),3,5,5,0
+R000219,Great value! Works better than expected. (Review #219),5,12,12,1
+R000220,Best purchase I've made this year. Worth every penny! (Review #220),4,12,33,1
+R000221,Amazing value for money. Very satisfied with my purchase. (Review #221),4,5,32,1
+R000222,Great quality and fast shipping. Highly recommend! (Review #222),5,28,35,1
+R000223,Not worth it at all. Very poor quality. (Review #223),1,4,24,0
+R000224,Amazing product! Fast delivery and well packaged. (Review #224),4,14,20,1
+R000225,Very unhappy with this purchase. Poor quality. (Review #225),1,2,5,0
+R000226,Cheap and flimsy. Broke on first use. (Review #226),3,14,18,0
+R000227,Fantastic product! Exceeded my expectations completely. (Review #227),5,7,29,1
+R000228,Excellent! No complaints at all. Very happy! (Review #228),5,10,39,1
+R000229,Highly recommend this to everyone. Top quality! (Review #229),4,26,37,1
+R000230,Fantastic product! Exceeded my expectations completely. (Review #230),5,18,34,1
+R000231,Perfect fit and excellent quality. Very satisfied! (Review #231),4,12,13,1
+R000232,Not as described. Very misleading product page. (Review #232),1,5,15,0
+R000233,Excellent build quality and very durable. (Review #233),5,9,19,1
+R000234,Cheap materials. Broke very easily. (Review #234),2,5,6,0
+R000235,Outstanding quality! Will definitely buy again. (Review #235),5,27,31,1
+R000236,Outstanding quality! Will definitely buy again. (Review #236),5,6,17,1
+R000237,Not as described. Very misleading product page. (Review #237),2,0,20,0
+R000238,Great product at a reasonable price. (Review #238),4,26,36,1
+R000239,Excellent product! Works perfectly as described. (Review #239),5,25,35,1
+R000240,Excellent product! Works perfectly as described. (Review #240),5,11,18,1
+R000241,Great quality and fast shipping. Highly recommend! (Review #241),5,28,33,1
+R000242,Absolutely love this product! Exceeded all my expectations. (Review #242),4,19,38,1
+R000243,Excellent! No complaints at all. Very happy! (Review #243),4,17,27,1
+R000244,Great quality and fast shipping. Highly recommend! (Review #244),4,13,20,1
+R000245,Very unsatisfied. Product does not work as advertised. (Review #245),2,8,14,0
+R000246,Great value! Works better than expected. (Review #246),5,16,34,1
+R000247,Great quality and fast shipping. Highly recommend! (Review #247),4,9,20,1
+R000248,Horrible product. Do not recommend to anyone. (Review #248),1,9,17,0
+R000249,Very pleased with this purchase. Works great! (Review #249),4,20,38,1
+R000250,Horrible product. Do not recommend to anyone. (Review #250),2,5,20,0
+R000251,Cheap and flimsy. Broke on first use. (Review #251),1,14,24,0
+R000252,Standard product. Does what it should. (Review #252),3,8,17,0
+R000253,Perfect fit and excellent quality. Very satisfied! (Review #253),4,25,30,1
+R000254,Works as expected. No complaints. (Review #254),3,8,16,0
+R000255,Superb product with excellent customer service. (Review #255),5,27,39,1
+R000256,Excellent! No complaints at all. Very happy! (Review #256),5,22,31,1
+R000257,Terrible product. Returned immediately. (Review #257),2,2,13,0
+R000258,Great quality and fast shipping. Highly recommend! (Review #258),5,15,22,1
+R000259,Highly recommend this to everyone. Top quality! (Review #259),5,28,28,1
+R000260,Excellent build quality and very durable. (Review #260),5,20,32,1
+R000261,Very disappointed. Not worth the money at all. (Review #261),1,9,10,0
+R000262,Excellent build quality and very durable. (Review #262),5,7,35,1
+R000263,Poor build quality. Would not buy again. (Review #263),2,7,18,0
+R000264,Standard product. Does what it should. (Review #264),3,7,15,0
+R000265,Excellent! No complaints at all. Very happy! (Review #265),5,21,23,1
+R000266,Great value! Works better than expected. (Review #266),4,9,33,1
+R000267,Great product at a reasonable price. (Review #267),4,19,35,1
+R000268,Excellent product! Works perfectly as described. (Review #268),4,9,37,1
+R000269,Outstanding quality! Will definitely buy again. (Review #269),5,18,28,1
+R000270,Average quality. Gets the job done. (Review #270),3,2,8,0
+R000271,Fair quality. Nothing to write home about. (Review #271),3,5,17,0
+R000272,Very unhappy with this purchase. Poor quality. (Review #272),2,9,19,0
+R000273,Very happy with this purchase. Great features! (Review #273),4,7,12,1
+R000274,Very bad quality. Money wasted. (Review #274),1,8,10,0
+R000275,Perfect fit and excellent quality. Very satisfied! (Review #275),4,14,16,1
+R000276,Horrible product. Do not recommend to anyone. (Review #276),1,2,7,0
+R000277,Very bad quality. Money wasted. (Review #277),1,3,16,0
+R000278,Moderate quality. Acceptable for the price. (Review #278),3,9,11,0
+R000279,Very happy with this purchase. Great features! (Review #279),4,6,17,1
+R000280,Very pleased with this purchase. Works great! (Review #280),5,9,19,1
+R000281,Very pleased with this purchase. Works great! (Review #281),4,9,24,1
+R000282,Outstanding quality! Will definitely buy again. (Review #282),5,20,32,1
+R000283,Product is okay. Nothing special but works. (Review #283),3,3,10,0
+R000284,"It's fine. Not great, not terrible. (Review #284)",3,3,5,0
+R000285,Great quality and fast shipping. Highly recommend! (Review #285),5,17,29,1
+R000286,Very unhappy with this purchase. Poor quality. (Review #286),3,11,11,0
+R000287,Amazing product! Fast delivery and well packaged. (Review #287),5,15,27,1
+R000288,Cheap materials. Broke very easily. (Review #288),1,10,15,0
+R000289,Amazing value for money. Very satisfied with my purchase. (Review #289),5,29,31,1
+R000290,Standard product. Does what it should. (Review #290),3,3,13,0
+R000291,Perfect! Exactly what I was looking for. (Review #291),4,8,9,1
+R000292,Poor build quality. Would not buy again. (Review #292),1,12,22,0
+R000293,Product is okay. Nothing special but works. (Review #293),3,9,10,0
+R000294,Disappointed with this purchase. Not recommended. (Review #294),2,5,23,0
+R000295,Cheap materials. Broke very easily. (Review #295),1,1,15,0
+R000296,Average product. Could be better. (Review #296),3,5,8,0
+R000297,Cheap and flimsy. Broke on first use. (Review #297),3,0,11,0
+R000298,Fantastic product! Exceeded my expectations completely. (Review #298),5,26,35,1
+R000299,Great value! Works better than expected. (Review #299),5,19,30,1
+R000300,Poor quality product. Would not recommend. (Review #300),2,11,17,0
+R000301,Absolutely love this product! Exceeded all my expectations. (Review #301),5,19,37,1
+R000302,Great quality and fast shipping. Highly recommend! (Review #302),4,8,24,1
+R000303,Very happy with this purchase. Great features! (Review #303),4,27,39,1
+R000304,Terrible! Would give zero stars if I could. (Review #304),3,14,17,0
+R000305,Poor quality product. Would not recommend. (Review #305),3,11,18,0
+R000306,Very pleased with this purchase. Works great! (Review #306),5,24,29,1
+R000307,Horrible experience. Product stopped working immediately. (Review #307),3,0,5,0
+R000308,Best purchase I've made this year. Worth every penny! (Review #308),4,29,36,1
+R000309,Very pleased with this purchase. Works great! (Review #309),5,12,39,1
+R000310,Perfect fit and excellent quality. Very satisfied! (Review #310),4,12,26,1
+R000311,Great value! Works better than expected. (Review #311),5,7,35,1
+R000312,Best purchase I've made this year. Worth every penny! (Review #312),4,19,32,1
+R000313,Highly recommend this to everyone. Top quality! (Review #313),4,13,18,1
+R000314,Great quality and fast shipping. Highly recommend! (Review #314),5,15,27,1
+R000315,Great value! Works better than expected. (Review #315),5,22,35,1
+R000316,Average product. Could be better. (Review #316),3,9,19,0
+R000317,Terrible quality. Broke after one day of use. (Review #317),3,8,15,0
+R000318,Very unhappy with this purchase. Poor quality. (Review #318),1,0,11,0
+R000319,Average product. Could be better. (Review #319),3,7,18,0
+R000320,Cheap materials. Broke very easily. (Review #320),2,1,1,0
+R000321,Absolutely love this product! Exceeded all my expectations. (Review #321),5,5,17,1
+R000322,Perfect! Exactly what I was looking for. (Review #322),4,11,36,1
+R000323,Cheap and flimsy. Broke on first use. (Review #323),3,9,15,0
+R000324,Terrible customer service and poor product quality. (Review #324),2,2,7,0
+R000325,Very happy with this purchase. Great features! (Review #325),4,13,30,1
+R000326,Fair quality. Nothing to write home about. (Review #326),3,3,17,0
+R000327,Not as described. Very misleading product page. (Review #327),2,3,8,0
+R000328,Poor quality product. Would not recommend. (Review #328),1,11,20,0
+R000329,Great value! Works better than expected. (Review #329),4,27,38,1
+R000330,Excellent build quality and very durable. (Review #330),5,23,36,1
+R000331,Superb product with excellent customer service. (Review #331),5,25,31,1
+R000332,Highly recommend this to everyone. Top quality! (Review #332),5,22,26,1
+R000333,Moderate quality. Acceptable for the price. (Review #333),3,4,6,0
+R000334,Wonderful product! Would definitely recommend. (Review #334),5,26,26,1
+R000335,Horrible product. Do not recommend to anyone. (Review #335),3,14,23,0
+R000336,Terrible! Would give zero stars if I could. (Review #336),2,11,22,0
+R000337,Cheap and flimsy. Broke on first use. (Review #337),3,8,11,0
+R000338,Great quality and fast shipping. Highly recommend! (Review #338),5,6,20,1
+R000339,Average product. Could be better. (Review #339),3,8,17,0
+R000340,Standard product. Does what it should. (Review #340),3,7,19,0
+R000341,Excellent build quality and very durable. (Review #341),5,25,39,1
+R000342,Superb product with excellent customer service. (Review #342),5,27,36,1
+R000343,Great product at a reasonable price. (Review #343),5,9,13,1
+R000344,Very happy with this purchase. Great features! (Review #344),4,19,32,1
+R000345,Excellent! No complaints at all. Very happy! (Review #345),5,10,26,1
+R000346,Great quality and fast shipping. Highly recommend! (Review #346),5,9,39,1
+R000347,Highly recommend this to everyone. Top quality! (Review #347),4,17,39,1
+R000348,Love it! Great design and functionality. (Review #348),5,26,39,1
+R000349,Fantastic product! Exceeded my expectations completely. (Review #349),5,13,13,1
+R000350,Superb product with excellent customer service. (Review #350),5,5,24,1
+R000351,Love it! Great design and functionality. (Review #351),5,9,20,1
+R000352,Perfect fit and excellent quality. Very satisfied! (Review #352),5,28,39,1
+R000353,Average product. Could be better. (Review #353),3,5,15,0
+R000354,Great value! Works better than expected. (Review #354),5,13,17,1
+R000355,Product is okay. Nothing special but works. (Review #355),3,8,10,0
+R000356,Amazing value for money. Very satisfied with my purchase. (Review #356),4,23,36,1
+R000357,Terrible! Would give zero stars if I could. (Review #357),3,7,17,0
+R000358,Great value! Works better than expected. (Review #358),5,11,34,1
+R000359,Great value! Works better than expected. (Review #359),5,10,29,1
+R000360,Excellent build quality and very durable. (Review #360),4,22,31,1
+R000361,Terrible customer service and poor product quality. (Review #361),3,0,22,0
+R000362,Very poor quality. Fell apart within a week. (Review #362),3,5,19,0
+R000363,Very unsatisfied. Product does not work as advertised. (Review #363),2,1,18,0
+R000364,Terrible customer service and poor product quality. (Review #364),3,0,11,0
+R000365,Great product at a reasonable price. (Review #365),5,5,23,1
+R000366,Works as expected. No complaints. (Review #366),3,9,13,0
+R000367,Great quality and fast shipping. Highly recommend! (Review #367),5,10,18,1
+R000368,Moderate quality. Acceptable for the price. (Review #368),3,9,17,0
+R000369,Very happy with this purchase. Great features! (Review #369),4,6,9,1
+R000370,Very poor quality. Fell apart within a week. (Review #370),3,12,20,0
+R000371,Excellent build quality and very durable. (Review #371),5,28,33,1
+R000372,Very bad quality. Money wasted. (Review #372),2,9,15,0
+R000373,Wonderful product! Would definitely recommend. (Review #373),5,29,29,1
+R000374,Perfect fit and excellent quality. Very satisfied! (Review #374),5,10,35,1
+R000375,Superb product with excellent customer service. (Review #375),5,14,15,1
+R000376,Best purchase I've made this year. Worth every penny! (Review #376),5,12,27,1
+R000377,Poor build quality. Would not buy again. (Review #377),1,4,18,0
+R000378,Very pleased with this purchase. Works great! (Review #378),5,27,32,1
+R000379,Poor build quality. Would not buy again. (Review #379),3,12,16,0
+R000380,Amazing product! Fast delivery and well packaged. (Review #380),5,19,22,1
+R000381,Decent product for the price. (Review #381),3,6,18,0
+R000382,Great quality and fast shipping. Highly recommend! (Review #382),4,8,23,1
+R000383,Great product at a reasonable price. (Review #383),5,19,21,1
+R000384,Fantastic product! Exceeded my expectations completely. (Review #384),5,22,23,1
+R000385,Excellent product! Works perfectly as described. (Review #385),5,15,21,1
+R000386,Cheap materials. Broke very easily. (Review #386),2,14,20,0
+R000387,Perfect fit and excellent quality. Very satisfied! (Review #387),5,14,37,1
+R000388,Decent product for the price. (Review #388),3,7,13,0
+R000389,Poor build quality. Would not buy again. (Review #389),1,9,23,0
+R000390,It's okay. Meets basic requirements. (Review #390),3,7,12,0
+R000391,Very happy with this purchase. Great features! (Review #391),5,19,28,1
+R000392,Fantastic product! Exceeded my expectations completely. (Review #392),5,20,36,1
+R000393,Amazing value for money. Very satisfied with my purchase. (Review #393),5,28,30,1
+R000394,It's okay. Meets basic requirements. (Review #394),3,3,6,0
+R000395,Great value! Works better than expected. (Review #395),4,21,23,1
+R000396,Product is okay. Nothing special but works. (Review #396),3,8,12,0
+R000397,Amazing product! Fast delivery and well packaged. (Review #397),5,7,34,1
+R000398,Love it! Great design and functionality. (Review #398),4,18,30,1
+R000399,Great quality and fast shipping. Highly recommend! (Review #399),4,11,31,1
+R000400,Cheap materials. Broke very easily. (Review #400),1,6,14,0
+R000401,Not as described. Very misleading product page. (Review #401),1,13,15,0
+R000402,Very poor quality. Fell apart within a week. (Review #402),2,6,18,0
+R000403,Superb product with excellent customer service. (Review #403),5,8,10,1
+R000404,Absolutely love this product! Exceeded all my expectations. (Review #404),4,13,19,1
+R000405,Perfect fit and excellent quality. Very satisfied! (Review #405),5,9,20,1
+R000406,Superb product with excellent customer service. (Review #406),5,22,24,1
+R000407,Best purchase I've made this year. Worth every penny! (Review #407),4,6,28,1
+R000408,Outstanding quality! Will definitely buy again. (Review #408),5,6,28,1
+R000409,Superb product with excellent customer service. (Review #409),5,8,12,1
+R000410,Very pleased with this purchase. Works great! (Review #410),4,20,29,1
+R000411,Amazing product! Fast delivery and well packaged. (Review #411),4,20,31,1
+R000412,"It's fine. Not great, not terrible. (Review #412)",3,9,15,0
+R000413,Superb product with excellent customer service. (Review #413),4,24,31,1
+R000414,Terrible quality. Broke after one day of use. (Review #414),3,4,23,0
+R000415,Cheap and flimsy. Broke on first use. (Review #415),2,0,20,0
+R000416,Very poor quality. Fell apart within a week. (Review #416),1,12,15,0
+R000417,Great value! Works better than expected. (Review #417),5,13,33,1
+R000418,Very happy with this purchase. Great features! (Review #418),5,7,29,1
+R000419,Average quality. Gets the job done. (Review #419),3,8,13,0
+R000420,Average product. Could be better. (Review #420),3,5,9,0
+R000421,Highly recommend this to everyone. Top quality! (Review #421),5,14,19,1
+R000422,Poor quality product. Would not recommend. (Review #422),2,9,22,0
+R000423,Poor quality product. Would not recommend. (Review #423),2,3,16,0
+R000424,Best purchase I've made this year. Worth every penny! (Review #424),4,6,23,1
+R000425,Average quality. Gets the job done. (Review #425),3,9,18,0
+R000426,Terrible quality. Broke after one day of use. (Review #426),3,13,13,0
+R000427,Terrible product. Returned immediately. (Review #427),1,2,4,0
+R000428,Excellent build quality and very durable. (Review #428),5,12,32,1
+R000429,Very pleased with this purchase. Works great! (Review #429),5,16,28,1
+R000430,Decent product for the price. (Review #430),3,3,8,0
+R000431,Love it! Great design and functionality. (Review #431),5,27,29,1
+R000432,Amazing value for money. Very satisfied with my purchase. (Review #432),5,14,38,1
+R000433,Love it! Great design and functionality. (Review #433),5,28,36,1
+R000434,Very happy with this purchase. Great features! (Review #434),4,13,26,1
+R000435,Amazing product! Fast delivery and well packaged. (Review #435),5,5,8,1
+R000436,Terrible customer service and poor product quality. (Review #436),3,6,9,0
+R000437,Perfect! Exactly what I was looking for. (Review #437),5,9,28,1
+R000438,Best purchase I've made this year. Worth every penny! (Review #438),5,26,39,1
+R000439,Amazing value for money. Very satisfied with my purchase. (Review #439),4,6,32,1
+R000440,Outstanding quality! Will definitely buy again. (Review #440),4,14,36,1
+R000441,Perfect! Exactly what I was looking for. (Review #441),5,17,37,1
+R000442,Disappointed with this purchase. Not recommended. (Review #442),3,1,5,0
+R000443,Decent product for the price. (Review #443),3,2,4,0
+R000444,Love it! Great design and functionality. (Review #444),5,24,39,1
+R000445,Excellent product! Works perfectly as described. (Review #445),5,20,37,1
+R000446,Very happy with this purchase. Great features! (Review #446),5,10,19,1
+R000447,Disappointed with this purchase. Not recommended. (Review #447),1,0,23,0
+R000448,Absolutely love this product! Exceeded all my expectations. (Review #448),5,20,20,1
+R000449,Terrible customer service and poor product quality. (Review #449),1,10,16,0
+R000450,Terrible customer service and poor product quality. (Review #450),1,0,22,0
+R000451,Wonderful product! Would definitely recommend. (Review #451),4,16,16,1
+R000452,Superb product with excellent customer service. (Review #452),4,29,35,1
+R000453,Disappointed with this purchase. Not recommended. (Review #453),3,2,18,0
+R000454,Works as expected. No complaints. (Review #454),3,9,18,0
+R000455,Excellent product! Works perfectly as described. (Review #455),5,19,37,1
+R000456,Very unhappy with this purchase. Poor quality. (Review #456),1,4,8,0
+R000457,Terrible customer service and poor product quality. (Review #457),1,5,19,0
+R000458,Perfect fit and excellent quality. Very satisfied! (Review #458),4,12,36,1
+R000459,Average quality. Gets the job done. (Review #459),3,4,4,0
+R000460,Excellent product! Works perfectly as described. (Review #460),5,13,37,1
+R000461,Great value! Works better than expected. (Review #461),5,8,19,1
+R000462,Great quality and fast shipping. Highly recommend! (Review #462),5,25,39,1
+R000463,Great quality and fast shipping. Highly recommend! (Review #463),4,19,35,1
+R000464,It's okay. Meets basic requirements. (Review #464),3,2,9,0
+R000465,Great value! Works better than expected. (Review #465),5,24,28,1
+R000466,Very unhappy with this purchase. Poor quality. (Review #466),3,7,9,0
+R000467,Not as described. Very misleading product page. (Review #467),3,8,22,0
+R000468,Excellent build quality and very durable. (Review #468),4,12,25,1
+R000469,Not as described. Very misleading product page. (Review #469),1,10,15,0
+R000470,Disappointed with this purchase. Not recommended. (Review #470),1,12,16,0
+R000471,Cheap and flimsy. Broke on first use. (Review #471),1,2,24,0
+R000472,Disappointed with this purchase. Not recommended. (Review #472),1,4,4,0
+R000473,Wonderful product! Would definitely recommend. (Review #473),4,11,22,1
+R000474,Horrible experience. Product stopped working immediately. (Review #474),1,9,18,0
+R000475,Absolutely love this product! Exceeded all my expectations. (Review #475),5,7,7,1
+R000476,Best purchase I've made this year. Worth every penny! (Review #476),5,14,15,1
+R000477,Fantastic product! Exceeded my expectations completely. (Review #477),5,18,24,1
+R000478,Very disappointed. Not worth the money at all. (Review #478),1,12,20,0
+R000479,Fantastic product! Exceeded my expectations completely. (Review #479),5,26,37,1
+R000480,Terrible product. Returned immediately. (Review #480),2,4,23,0
+R000481,Wonderful product! Would definitely recommend. (Review #481),5,10,33,1
+R000482,Excellent product! Works perfectly as described. (Review #482),5,8,27,1
+R000483,Poor quality product. Would not recommend. (Review #483),1,5,12,0
+R000484,Fantastic product! Exceeded my expectations completely. (Review #484),5,8,35,1
+R000485,Terrible! Would give zero stars if I could. (Review #485),1,6,9,0
+R000486,Best purchase I've made this year. Worth every penny! (Review #486),4,20,39,1
+R000487,Great quality and fast shipping. Highly recommend! (Review #487),5,23,39,1
+R000488,Very unhappy with this purchase. Poor quality. (Review #488),1,12,23,0
+R000489,Very poor quality. Fell apart within a week. (Review #489),1,3,21,0
+R000490,Excellent product! Works perfectly as described. (Review #490),4,21,21,1
+R000491,Excellent! No complaints at all. Very happy! (Review #491),4,19,29,1
+R000492,Disappointed with this purchase. Not recommended. (Review #492),1,5,8,0
+R000493,Very pleased with this purchase. Works great! (Review #493),4,10,24,1
+R000494,Very unsatisfied. Product does not work as advertised. (Review #494),2,9,24,0
+R000495,Excellent! No complaints at all. Very happy! (Review #495),5,22,24,1
+R000496,Perfect fit and excellent quality. Very satisfied! (Review #496),5,26,38,1
+R000497,Disappointed with this purchase. Not recommended. (Review #497),2,2,11,0
+R000498,Standard product. Does what it should. (Review #498),3,4,8,0
+R000499,Horrible experience. Product stopped working immediately. (Review #499),1,4,13,0
+R000500,Decent product for the price. (Review #500),3,7,16,0
+R000501,Perfect! Exactly what I was looking for. (Review #501),5,7,7,1
+R000502,Complete waste of money. Do not buy! (Review #502),2,5,18,0
+R000503,Terrible! Would give zero stars if I could. (Review #503),2,3,23,0
+R000504,Highly recommend this to everyone. Top quality! (Review #504),4,26,37,1
+R000505,Great product at a reasonable price. (Review #505),4,20,35,1
+R000506,Cheap materials. Broke very easily. (Review #506),3,5,16,0
+R000507,Excellent product! Works perfectly as described. (Review #507),4,24,25,1
+R000508,Moderate quality. Acceptable for the price. (Review #508),3,6,9,0
+R000509,Perfect! Exactly what I was looking for. (Review #509),4,19,36,1
+R000510,Very unsatisfied. Product does not work as advertised. (Review #510),3,14,20,0
+R000511,Highly recommend this to everyone. Top quality! (Review #511),5,18,22,1
+R000512,Average quality. Gets the job done. (Review #512),3,6,8,0
+R000513,Horrible experience. Product stopped working immediately. (Review #513),2,2,20,0
+R000514,Moderate quality. Acceptable for the price. (Review #514),3,6,14,0
+R000515,Excellent product! Works perfectly as described. (Review #515),5,29,35,1
+R000516,Terrible quality. Broke after one day of use. (Review #516),2,12,24,0
+R000517,Standard product. Does what it should. (Review #517),3,4,12,0
+R000518,Horrible product. Do not recommend to anyone. (Review #518),2,5,18,0
+R000519,Absolutely love this product! Exceeded all my expectations. (Review #519),5,9,10,1
+R000520,Very disappointed. Not worth the money at all. (Review #520),1,2,8,0
+R000521,Very pleased with this purchase. Works great! (Review #521),5,14,16,1
+R000522,Perfect fit and excellent quality. Very satisfied! (Review #522),4,11,31,1
+R000523,Excellent product! Works perfectly as described. (Review #523),5,26,33,1
+R000524,Very pleased with this purchase. Works great! (Review #524),5,18,26,1
+R000525,Perfect fit and excellent quality. Very satisfied! (Review #525),4,29,36,1
+R000526,Superb product with excellent customer service. (Review #526),4,14,33,1
+R000527,Not as described. Very misleading product page. (Review #527),2,8,18,0
+R000528,Very unhappy with this purchase. Poor quality. (Review #528),1,11,20,0
+R000529,Very happy with this purchase. Great features! (Review #529),5,25,32,1
+R000530,Very bad quality. Money wasted. (Review #530),1,13,20,0
+R000531,Excellent! No complaints at all. Very happy! (Review #531),5,6,12,1
+R000532,Disappointed with this purchase. Not recommended. (Review #532),3,1,11,0
+R000533,Product is okay. Nothing special but works. (Review #533),3,5,5,0
+R000534,Superb product with excellent customer service. (Review #534),5,20,30,1
+R000535,Outstanding quality! Will definitely buy again. (Review #535),5,23,31,1
+R000536,Terrible product. Returned immediately. (Review #536),1,0,12,0
+R000537,Works as expected. No complaints. (Review #537),3,7,19,0
+R000538,Outstanding quality! Will definitely buy again. (Review #538),5,27,37,1
+R000539,Poor quality product. Would not recommend. (Review #539),2,8,9,0
+R000540,Amazing value for money. Very satisfied with my purchase. (Review #540),5,13,32,1
+R000541,Average product. Could be better. (Review #541),3,4,15,0
+R000542,Love it! Great design and functionality. (Review #542),5,16,27,1
+R000543,Great quality and fast shipping. Highly recommend! (Review #543),5,16,31,1
+R000544,Terrible quality. Broke after one day of use. (Review #544),1,3,4,0
+R000545,Very pleased with this purchase. Works great! (Review #545),4,15,39,1
+R000546,Perfect fit and excellent quality. Very satisfied! (Review #546),5,15,29,1
+R000547,Absolutely love this product! Exceeded all my expectations. (Review #547),4,20,21,1
+R000548,Superb product with excellent customer service. (Review #548),4,19,25,1
+R000549,Excellent! No complaints at all. Very happy! (Review #549),4,12,34,1
+R000550,Best purchase I've made this year. Worth every penny! (Review #550),5,29,34,1
+R000551,Best purchase I've made this year. Worth every penny! (Review #551),5,25,38,1
+R000552,Complete waste of money. Do not buy! (Review #552),3,6,14,0
+R000553,Disappointed with this purchase. Not recommended. (Review #553),3,2,2,0
+R000554,It's okay. Meets basic requirements. (Review #554),3,4,14,0
+R000555,Great product at a reasonable price. (Review #555),5,8,28,1
+R000556,Best purchase I've made this year. Worth every penny! (Review #556),5,18,37,1
+R000557,Superb product with excellent customer service. (Review #557),5,10,32,1
+R000558,Wonderful product! Would definitely recommend. (Review #558),5,7,25,1
+R000559,Terrible! Would give zero stars if I could. (Review #559),3,13,21,0
+R000560,Wonderful product! Would definitely recommend. (Review #560),5,18,23,1
+R000561,Excellent product! Works perfectly as described. (Review #561),4,13,13,1
+R000562,Great product at a reasonable price. (Review #562),5,7,20,1
+R000563,Complete waste of money. Do not buy! (Review #563),1,11,18,0
+R000564,Average product. Could be better. (Review #564),3,2,17,0
+R000565,Perfect fit and excellent quality. Very satisfied! (Review #565),4,16,18,1
+R000566,Great product at a reasonable price. (Review #566),5,25,29,1
+R000567,Amazing value for money. Very satisfied with my purchase. (Review #567),5,5,13,1
+R000568,Decent product for the price. (Review #568),3,4,4,0
+R000569,Absolutely love this product! Exceeded all my expectations. (Review #569),4,27,34,1
+R000570,Highly recommend this to everyone. Top quality! (Review #570),5,19,27,1
+R000571,Excellent! No complaints at all. Very happy! (Review #571),5,12,32,1
+R000572,Terrible! Would give zero stars if I could. (Review #572),2,2,5,0
+R000573,Complete waste of money. Do not buy! (Review #573),1,12,14,0
+R000574,Very disappointed. Not worth the money at all. (Review #574),1,10,16,0
+R000575,Fair quality. Nothing to write home about. (Review #575),3,8,13,0
+R000576,Great value! Works better than expected. (Review #576),5,16,21,1
+R000577,Superb product with excellent customer service. (Review #577),4,14,14,1
+R000578,Excellent build quality and very durable. (Review #578),5,12,25,1
+R000579,Disappointed with this purchase. Not recommended. (Review #579),1,0,12,0
+R000580,Perfect fit and excellent quality. Very satisfied! (Review #580),4,12,22,1
+R000581,Terrible quality. Broke after one day of use. (Review #581),1,4,24,0
+R000582,Fantastic product! Exceeded my expectations completely. (Review #582),4,13,21,1
+R000583,Horrible product. Do not recommend to anyone. (Review #583),2,7,13,0
+R000584,Perfect! Exactly what I was looking for. (Review #584),5,15,28,1
+R000585,Product is okay. Nothing special but works. (Review #585),3,9,11,0
+R000586,Superb product with excellent customer service. (Review #586),5,17,28,1
+R000587,Terrible quality. Broke after one day of use. (Review #587),3,6,10,0
+R000588,Great product at a reasonable price. (Review #588),4,17,31,1
+R000589,Very pleased with this purchase. Works great! (Review #589),5,22,23,1
+R000590,Terrible quality. Broke after one day of use. (Review #590),1,1,5,0
+R000591,Superb product with excellent customer service. (Review #591),5,5,16,1
+R000592,Very pleased with this purchase. Works great! (Review #592),5,6,34,1
+R000593,Very disappointed. Not worth the money at all. (Review #593),3,12,21,0
+R000594,Wonderful product! Would definitely recommend. (Review #594),5,29,35,1
+R000595,Decent product for the price. (Review #595),3,7,17,0
+R000596,Very poor quality. Fell apart within a week. (Review #596),3,13,20,0
+R000597,Worst purchase ever. Total disappointment. (Review #597),1,2,12,0
+R000598,Excellent build quality and very durable. (Review #598),5,9,29,1
+R000599,Very poor quality. Fell apart within a week. (Review #599),3,5,15,0
+R000600,Best purchase I've made this year. Worth every penny! (Review #600),4,13,33,1
+R000601,Average quality. Gets the job done. (Review #601),3,9,11,0
+R000602,Highly recommend this to everyone. Top quality! (Review #602),5,27,34,1
+R000603,Standard product. Does what it should. (Review #603),3,4,12,0
+R000604,Absolutely love this product! Exceeded all my expectations. (Review #604),5,6,33,1
+R000605,Excellent product! Works perfectly as described. (Review #605),4,5,5,1
+R000606,"It's fine. Not great, not terrible. (Review #606)",3,6,15,0
+R000607,Poor quality product. Would not recommend. (Review #607),1,14,24,0
+R000608,Perfect fit and excellent quality. Very satisfied! (Review #608),4,9,16,1
+R000609,Excellent! No complaints at all. Very happy! (Review #609),5,10,10,1
+R000610,Perfect fit and excellent quality. Very satisfied! (Review #610),4,9,38,1
+R000611,Best purchase I've made this year. Worth every penny! (Review #611),5,8,33,1
+R000612,Love it! Great design and functionality. (Review #612),5,14,32,1
+R000613,Very pleased with this purchase. Works great! (Review #613),5,14,18,1
+R000614,Horrible experience. Product stopped working immediately. (Review #614),3,4,6,0
+R000615,Decent product for the price. (Review #615),3,3,11,0
+R000616,Decent product for the price. (Review #616),3,2,14,0
+R000617,Average product. Could be better. (Review #617),3,5,9,0
+R000618,Perfect fit and excellent quality. Very satisfied! (Review #618),5,17,38,1
+R000619,Wonderful product! Would definitely recommend. (Review #619),5,6,37,1
+R000620,Horrible product. Do not recommend to anyone. (Review #620),2,14,18,0
+R000621,It's okay. Meets basic requirements. (Review #621),3,5,7,0
+R000622,Best purchase I've made this year. Worth every penny! (Review #622),4,6,16,1
+R000623,Perfect fit and excellent quality. Very satisfied! (Review #623),5,22,29,1
+R000624,Wonderful product! Would definitely recommend. (Review #624),4,25,32,1
+R000625,Perfect fit and excellent quality. Very satisfied! (Review #625),5,26,28,1
+R000626,Great quality and fast shipping. Highly recommend! (Review #626),5,17,31,1
+R000627,Works as expected. No complaints. (Review #627),3,7,17,0
+R000628,Amazing value for money. Very satisfied with my purchase. (Review #628),5,24,32,1
+R000629,Average product. Could be better. (Review #629),3,2,17,0
+R000630,Excellent! No complaints at all. Very happy! (Review #630),5,27,36,1
+R000631,Love it! Great design and functionality. (Review #631),4,28,34,1
+R000632,Love it! Great design and functionality. (Review #632),5,23,39,1
+R000633,Average quality. Gets the job done. (Review #633),3,5,7,0
+R000634,Very bad quality. Money wasted. (Review #634),2,12,14,0
+R000635,Very happy with this purchase. Great features! (Review #635),4,17,33,1
+R000636,Terrible quality. Broke after one day of use. (Review #636),3,2,7,0
+R000637,Amazing value for money. Very satisfied with my purchase. (Review #637),5,18,33,1
+R000638,Very unsatisfied. Product does not work as advertised. (Review #638),3,9,18,0
+R000639,Not worth it at all. Very poor quality. (Review #639),3,8,10,0
+R000640,Very pleased with this purchase. Works great! (Review #640),5,22,29,1
+R000641,Fair quality. Nothing to write home about. (Review #641),3,8,14,0
+R000642,Excellent product! Works perfectly as described. (Review #642),5,5,19,1
+R000643,Superb product with excellent customer service. (Review #643),5,13,13,1
+R000644,Very disappointed. Not worth the money at all. (Review #644),1,6,14,0
+R000645,Terrible product. Returned immediately. (Review #645),1,13,18,0
+R000646,Superb product with excellent customer service. (Review #646),4,17,29,1
+R000647,Disappointed with this purchase. Not recommended. (Review #647),3,10,15,0
+R000648,Superb product with excellent customer service. (Review #648),4,6,21,1
+R000649,Great quality and fast shipping. Highly recommend! (Review #649),4,17,31,1
+R000650,Great quality and fast shipping. Highly recommend! (Review #650),4,12,34,1
+R000651,It's okay. Meets basic requirements. (Review #651),3,4,9,0
+R000652,Perfect! Exactly what I was looking for. (Review #652),4,13,33,1
+R000653,Wonderful product! Would definitely recommend. (Review #653),5,29,37,1
+R000654,Perfect fit and excellent quality. Very satisfied! (Review #654),5,14,23,1
+R000655,Terrible! Would give zero stars if I could. (Review #655),2,1,14,0
+R000656,Great product at a reasonable price. (Review #656),5,28,33,1
+R000657,Excellent product! Works perfectly as described. (Review #657),4,27,34,1
+R000658,Great product at a reasonable price. (Review #658),5,28,29,1
+R000659,Worst purchase ever. Total disappointment. (Review #659),2,14,22,0
+R000660,Great value! Works better than expected. (Review #660),4,10,26,1
+R000661,Great value! Works better than expected. (Review #661),5,10,14,1
+R000662,Moderate quality. Acceptable for the price. (Review #662),3,2,12,0
+R000663,Great quality and fast shipping. Highly recommend! (Review #663),5,8,25,1
+R000664,"It's fine. Not great, not terrible. (Review #664)",3,2,7,0
+R000665,Highly recommend this to everyone. Top quality! (Review #665),5,21,21,1
+R000666,Moderate quality. Acceptable for the price. (Review #666),3,9,15,0
+R000667,Love it! Great design and functionality. (Review #667),5,5,28,1
+R000668,Horrible product. Do not recommend to anyone. (Review #668),2,8,16,0
+R000669,Wonderful product! Would definitely recommend. (Review #669),5,9,18,1
+R000670,Amazing product! Fast delivery and well packaged. (Review #670),5,13,15,1
+R000671,Great value! Works better than expected. (Review #671),5,7,13,1
+R000672,Cheap and flimsy. Broke on first use. (Review #672),2,3,4,0
+R000673,Very happy with this purchase. Great features! (Review #673),5,26,33,1
+R000674,Complete waste of money. Do not buy! (Review #674),2,12,24,0
+R000675,Superb product with excellent customer service. (Review #675),5,22,24,1
+R000676,Highly recommend this to everyone. Top quality! (Review #676),4,12,33,1
+R000677,Excellent product! Works perfectly as described. (Review #677),4,15,17,1
+R000678,Horrible product. Do not recommend to anyone. (Review #678),1,9,13,0
+R000679,Fantastic product! Exceeded my expectations completely. (Review #679),4,9,14,1
+R000680,Perfect fit and excellent quality. Very satisfied! (Review #680),4,14,16,1
+R000681,Very pleased with this purchase. Works great! (Review #681),5,16,37,1
+R000682,Love it! Great design and functionality. (Review #682),5,10,10,1
+R000683,Amazing product! Fast delivery and well packaged. (Review #683),5,12,39,1
+R000684,Average product. Could be better. (Review #684),3,6,15,0
+R000685,Worst purchase ever. Total disappointment. (Review #685),1,5,11,0
+R000686,Absolutely love this product! Exceeded all my expectations. (Review #686),5,11,30,1
+R000687,Poor build quality. Would not buy again. (Review #687),1,10,14,0
+R000688,Not as described. Very misleading product page. (Review #688),3,2,10,0
+R000689,Superb product with excellent customer service. (Review #689),5,29,36,1
+R000690,Excellent product! Works perfectly as described. (Review #690),5,13,14,1
+R000691,Disappointed with this purchase. Not recommended. (Review #691),2,6,17,0
+R000692,Superb product with excellent customer service. (Review #692),5,9,32,1
+R000693,Average quality. Gets the job done. (Review #693),3,4,18,0
+R000694,Very happy with this purchase. Great features! (Review #694),4,16,22,1
+R000695,Fantastic product! Exceeded my expectations completely. (Review #695),5,23,33,1
+R000696,Fair quality. Nothing to write home about. (Review #696),3,9,12,0
+R000697,Love it! Great design and functionality. (Review #697),4,21,35,1
+R000698,Fair quality. Nothing to write home about. (Review #698),3,7,18,0
+R000699,Very happy with this purchase. Great features! (Review #699),5,21,38,1
+R000700,Excellent! No complaints at all. Very happy! (Review #700),4,28,33,1
+R000701,Outstanding quality! Will definitely buy again. (Review #701),5,19,39,1
+R000702,Average product. Could be better. (Review #702),3,7,12,0
+R000703,Terrible product. Returned immediately. (Review #703),2,12,14,0
+R000704,Superb product with excellent customer service. (Review #704),4,15,26,1
+R000705,Not worth it at all. Very poor quality. (Review #705),3,1,11,0
+R000706,Highly recommend this to everyone. Top quality! (Review #706),5,20,23,1
+R000707,Fair quality. Nothing to write home about. (Review #707),3,9,19,0
+R000708,Moderate quality. Acceptable for the price. (Review #708),3,5,15,0
+R000709,Great value! Works better than expected. (Review #709),5,27,32,1
+R000710,Very poor quality. Fell apart within a week. (Review #710),1,2,3,0
+R000711,Very unsatisfied. Product does not work as advertised. (Review #711),2,1,2,0
+R000712,Disappointed with this purchase. Not recommended. (Review #712),3,13,16,0
+R000713,Absolutely love this product! Exceeded all my expectations. (Review #713),5,21,38,1
+R000714,Poor build quality. Would not buy again. (Review #714),1,9,12,0
+R000715,Fantastic product! Exceeded my expectations completely. (Review #715),5,25,32,1
+R000716,Terrible customer service and poor product quality. (Review #716),3,7,22,0
+R000717,Amazing value for money. Very satisfied with my purchase. (Review #717),4,7,19,1
+R000718,Excellent product! Works perfectly as described. (Review #718),4,28,34,1
+R000719,"It's fine. Not great, not terrible. (Review #719)",3,2,8,0
+R000720,Excellent! No complaints at all. Very happy! (Review #720),4,7,33,1
+R000721,Perfect fit and excellent quality. Very satisfied! (Review #721),5,24,36,1
+R000722,Great value! Works better than expected. (Review #722),5,22,22,1
+R000723,Excellent build quality and very durable. (Review #723),5,27,36,1
+R000724,Worst purchase ever. Total disappointment. (Review #724),1,9,9,0
+R000725,Great quality and fast shipping. Highly recommend! (Review #725),5,13,16,1
+R000726,Love it! Great design and functionality. (Review #726),5,25,27,1
+R000727,Wonderful product! Would definitely recommend. (Review #727),4,11,25,1
+R000728,Standard product. Does what it should. (Review #728),3,9,13,0
+R000729,Excellent product! Works perfectly as described. (Review #729),5,24,38,1
+R000730,Excellent build quality and very durable. (Review #730),5,13,28,1
+R000731,Perfect! Exactly what I was looking for. (Review #731),4,18,21,1
+R000732,Best purchase I've made this year. Worth every penny! (Review #732),5,7,30,1
+R000733,Complete waste of money. Do not buy! (Review #733),2,7,16,0
+R000734,Very disappointed. Not worth the money at all. (Review #734),3,6,18,0
+R000735,Very happy with this purchase. Great features! (Review #735),4,29,34,1
+R000736,Fantastic product! Exceeded my expectations completely. (Review #736),4,11,16,1
+R000737,Excellent! No complaints at all. Very happy! (Review #737),4,23,37,1
+R000738,Highly recommend this to everyone. Top quality! (Review #738),4,8,22,1
+R000739,Excellent build quality and very durable. (Review #739),5,22,26,1
+R000740,Very unhappy with this purchase. Poor quality. (Review #740),1,13,23,0
+R000741,Decent product for the price. (Review #741),3,8,15,0
+R000742,Terrible customer service and poor product quality. (Review #742),2,10,16,0
+R000743,Fantastic product! Exceeded my expectations completely. (Review #743),4,6,14,1
+R000744,Fantastic product! Exceeded my expectations completely. (Review #744),5,21,24,1
+R000745,Moderate quality. Acceptable for the price. (Review #745),3,4,8,0
+R000746,Perfect fit and excellent quality. Very satisfied! (Review #746),5,29,31,1
+R000747,Very happy with this purchase. Great features! (Review #747),5,6,20,1
+R000748,Very poor quality. Fell apart within a week. (Review #748),3,6,12,0
+R000749,Moderate quality. Acceptable for the price. (Review #749),3,2,3,0
+R000750,Worst purchase ever. Total disappointment. (Review #750),1,5,24,0
+R000751,"It's fine. Not great, not terrible. (Review #751)",3,2,18,0
+R000752,Very bad quality. Money wasted. (Review #752),1,0,16,0
+R000753,Very pleased with this purchase. Works great! (Review #753),5,8,25,1
+R000754,Love it! Great design and functionality. (Review #754),5,12,25,1
+R000755,Terrible product. Returned immediately. (Review #755),3,6,9,0
+R000756,Wonderful product! Would definitely recommend. (Review #756),5,5,23,1
+R000757,Amazing value for money. Very satisfied with my purchase. (Review #757),5,10,17,1
+R000758,Best purchase I've made this year. Worth every penny! (Review #758),5,20,30,1
+R000759,Decent product for the price. (Review #759),3,8,11,0
+R000760,Very disappointed. Not worth the money at all. (Review #760),3,2,6,0
+R000761,Great product at a reasonable price. (Review #761),5,7,22,1
+R000762,"It's fine. Not great, not terrible. (Review #762)",3,3,18,0
+R000763,Absolutely love this product! Exceeded all my expectations. (Review #763),5,25,35,1
+R000764,Highly recommend this to everyone. Top quality! (Review #764),5,5,9,1
+R000765,Terrible product. Returned immediately. (Review #765),2,7,7,0
+R000766,Amazing product! Fast delivery and well packaged. (Review #766),5,26,30,1
+R000767,Very pleased with this purchase. Works great! (Review #767),5,5,17,1
+R000768,Not as described. Very misleading product page. (Review #768),2,13,19,0
+R000769,Excellent! No complaints at all. Very happy! (Review #769),4,22,31,1
+R000770,Fair quality. Nothing to write home about. (Review #770),3,3,12,0
+R000771,Outstanding quality! Will definitely buy again. (Review #771),5,13,17,1
+R000772,Excellent! No complaints at all. Very happy! (Review #772),5,21,32,1
+R000773,Best purchase I've made this year. Worth every penny! (Review #773),4,29,31,1
+R000774,Fantastic product! Exceeded my expectations completely. (Review #774),5,15,37,1
+R000775,Very pleased with this purchase. Works great! (Review #775),5,13,34,1
+R000776,Very unhappy with this purchase. Poor quality. (Review #776),2,14,15,0
+R000777,Great quality and fast shipping. Highly recommend! (Review #777),5,10,24,1
+R000778,Very happy with this purchase. Great features! (Review #778),5,20,25,1
+R000779,Excellent product! Works perfectly as described. (Review #779),4,6,34,1
+R000780,Wonderful product! Would definitely recommend. (Review #780),4,14,34,1
+R000781,Average product. Could be better. (Review #781),3,4,19,0
+R000782,Excellent product! Works perfectly as described. (Review #782),5,29,29,1
+R000783,Excellent product! Works perfectly as described. (Review #783),5,13,16,1
+R000784,Standard product. Does what it should. (Review #784),3,5,13,0
+R000785,Cheap materials. Broke very easily. (Review #785),2,5,20,0
+R000786,Cheap materials. Broke very easily. (Review #786),1,5,22,0
+R000787,Very pleased with this purchase. Works great! (Review #787),4,13,39,1
+R000788,Perfect fit and excellent quality. Very satisfied! (Review #788),5,13,22,1
+R000789,Disappointed with this purchase. Not recommended. (Review #789),1,0,20,0
+R000790,Decent product for the price. (Review #790),3,8,8,0
+R000791,Amazing value for money. Very satisfied with my purchase. (Review #791),4,6,16,1
+R000792,Best purchase I've made this year. Worth every penny! (Review #792),4,5,15,1
+R000793,Amazing product! Fast delivery and well packaged. (Review #793),5,22,27,1
+R000794,Excellent product! Works perfectly as described. (Review #794),5,17,30,1
+R000795,Outstanding quality! Will definitely buy again. (Review #795),5,28,38,1
+R000796,Wonderful product! Would definitely recommend. (Review #796),5,21,29,1
+R000797,Love it! Great design and functionality. (Review #797),5,21,21,1
+R000798,Moderate quality. Acceptable for the price. (Review #798),3,3,4,0
+R000799,Very unsatisfied. Product does not work as advertised. (Review #799),2,5,12,0
+R000800,Love it! Great design and functionality. (Review #800),5,22,23,1
+R000801,Love it! Great design and functionality. (Review #801),5,17,20,1
+R000802,Perfect! Exactly what I was looking for. (Review #802),4,26,33,1
+R000803,Product is okay. Nothing special but works. (Review #803),3,8,10,0
+R000804,Great value! Works better than expected. (Review #804),5,10,15,1
+R000805,Amazing value for money. Very satisfied with my purchase. (Review #805),5,25,26,1
+R000806,Decent product for the price. (Review #806),3,4,6,0
+R000807,Terrible quality. Broke after one day of use. (Review #807),1,11,21,0
+R000808,Excellent! No complaints at all. Very happy! (Review #808),5,17,39,1
+R000809,Amazing value for money. Very satisfied with my purchase. (Review #809),5,14,30,1
+R000810,Perfect! Exactly what I was looking for. (Review #810),4,21,29,1
+R000811,Excellent build quality and very durable. (Review #811),5,26,34,1
+R000812,Standard product. Does what it should. (Review #812),3,8,8,0
+R000813,Amazing product! Fast delivery and well packaged. (Review #813),5,29,34,1
+R000814,Very pleased with this purchase. Works great! (Review #814),5,17,30,1
+R000815,Amazing product! Fast delivery and well packaged. (Review #815),4,21,28,1
+R000816,Works as expected. No complaints. (Review #816),3,7,18,0
+R000817,Absolutely love this product! Exceeded all my expectations. (Review #817),5,15,24,1
+R000818,Standard product. Does what it should. (Review #818),3,3,17,0
+R000819,Excellent product! Works perfectly as described. (Review #819),4,14,24,1
+R000820,Very pleased with this purchase. Works great! (Review #820),5,23,37,1
+R000821,Terrible customer service and poor product quality. (Review #821),3,8,22,0
+R000822,Terrible quality. Broke after one day of use. (Review #822),2,9,16,0
+R000823,Terrible quality. Broke after one day of use. (Review #823),1,1,19,0
+R000824,Absolutely love this product! Exceeded all my expectations. (Review #824),5,20,34,1
+R000825,Perfect fit and excellent quality. Very satisfied! (Review #825),5,11,34,1
+R000826,Not as described. Very misleading product page. (Review #826),1,9,9,0
+R000827,Horrible product. Do not recommend to anyone. (Review #827),3,0,16,0
+R000828,Very unsatisfied. Product does not work as advertised. (Review #828),1,12,14,0
+R000829,Love it! Great design and functionality. (Review #829),5,20,28,1
+R000830,Absolutely love this product! Exceeded all my expectations. (Review #830),5,26,34,1
+R000831,Wonderful product! Would definitely recommend. (Review #831),4,11,24,1
+R000832,Wonderful product! Would definitely recommend. (Review #832),5,17,31,1
+R000833,Great product at a reasonable price. (Review #833),5,12,29,1
+R000834,Average quality. Gets the job done. (Review #834),3,9,16,0
+R000835,Moderate quality. Acceptable for the price. (Review #835),3,9,12,0
+R000836,Terrible! Would give zero stars if I could. (Review #836),2,12,13,0
+R000837,Excellent build quality and very durable. (Review #837),5,24,39,1
+R000838,Standard product. Does what it should. (Review #838),3,6,8,0
+R000839,Great product at a reasonable price. (Review #839),5,27,30,1
+R000840,Excellent! No complaints at all. Very happy! (Review #840),4,15,25,1
+R000841,Horrible product. Do not recommend to anyone. (Review #841),1,14,15,0
+R000842,Very bad quality. Money wasted. (Review #842),1,3,10,0
+R000843,Amazing value for money. Very satisfied with my purchase. (Review #843),5,11,36,1
+R000844,Poor quality product. Would not recommend. (Review #844),2,11,23,0
+R000845,Very happy with this purchase. Great features! (Review #845),5,10,38,1
+R000846,Amazing product! Fast delivery and well packaged. (Review #846),5,7,27,1
+R000847,Complete waste of money. Do not buy! (Review #847),3,4,13,0
+R000848,Excellent build quality and very durable. (Review #848),5,20,27,1
+R000849,Superb product with excellent customer service. (Review #849),5,6,35,1
+R000850,Standard product. Does what it should. (Review #850),3,5,15,0
+R000851,Perfect fit and excellent quality. Very satisfied! (Review #851),5,22,33,1
+R000852,Great value! Works better than expected. (Review #852),5,21,26,1
+R000853,Best purchase I've made this year. Worth every penny! (Review #853),5,5,34,1
+R000854,Great product at a reasonable price. (Review #854),4,8,14,1
+R000855,Perfect! Exactly what I was looking for. (Review #855),5,19,22,1
+R000856,Outstanding quality! Will definitely buy again. (Review #856),5,9,28,1
+R000857,Superb product with excellent customer service. (Review #857),4,26,31,1
+R000858,Best purchase I've made this year. Worth every penny! (Review #858),5,28,29,1
+R000859,Terrible product. Returned immediately. (Review #859),3,7,13,0
+R000860,Average product. Could be better. (Review #860),3,3,4,0
+R000861,Terrible quality. Broke after one day of use. (Review #861),2,5,20,0
+R000862,Poor build quality. Would not buy again. (Review #862),1,14,24,0
+R000863,Cheap materials. Broke very easily. (Review #863),1,10,12,0
+R000864,Amazing product! Fast delivery and well packaged. (Review #864),5,21,23,1
+R000865,Wonderful product! Would definitely recommend. (Review #865),5,20,22,1
+R000866,Great product at a reasonable price. (Review #866),5,21,24,1
+R000867,Very pleased with this purchase. Works great! (Review #867),5,7,9,1
+R000868,Cheap materials. Broke very easily. (Review #868),1,3,21,0
+R000869,Fantastic product! Exceeded my expectations completely. (Review #869),4,29,32,1
+R000870,Love it! Great design and functionality. (Review #870),5,27,38,1
+R000871,Amazing value for money. Very satisfied with my purchase. (Review #871),5,16,33,1
+R000872,Horrible product. Do not recommend to anyone. (Review #872),1,5,18,0
+R000873,Love it! Great design and functionality. (Review #873),5,27,32,1
+R000874,Love it! Great design and functionality. (Review #874),4,9,31,1
+R000875,Worst purchase ever. Total disappointment. (Review #875),1,5,23,0
+R000876,Not as described. Very misleading product page. (Review #876),2,14,21,0
+R000877,Cheap and flimsy. Broke on first use. (Review #877),2,12,13,0
+R000878,Amazing product! Fast delivery and well packaged. (Review #878),4,15,29,1
+R000879,Terrible! Would give zero stars if I could. (Review #879),3,2,14,0
+R000880,Amazing value for money. Very satisfied with my purchase. (Review #880),5,6,31,1
+R000881,Poor build quality. Would not buy again. (Review #881),1,5,24,0
+R000882,Superb product with excellent customer service. (Review #882),4,21,36,1
+R000883,Very unsatisfied. Product does not work as advertised. (Review #883),1,12,22,0
+R000884,Works as expected. No complaints. (Review #884),3,8,15,0
+R000885,Moderate quality. Acceptable for the price. (Review #885),3,4,6,0
+R000886,Fantastic product! Exceeded my expectations completely. (Review #886),5,27,35,1
+R000887,Great product at a reasonable price. (Review #887),5,11,31,1
+R000888,Product is okay. Nothing special but works. (Review #888),3,2,11,0
+R000889,"It's fine. Not great, not terrible. (Review #889)",3,7,17,0
+R000890,Not as described. Very misleading product page. (Review #890),1,1,20,0
+R000891,Fantastic product! Exceeded my expectations completely. (Review #891),4,19,23,1
+R000892,Amazing value for money. Very satisfied with my purchase. (Review #892),5,12,19,1
+R000893,Superb product with excellent customer service. (Review #893),4,12,35,1
+R000894,Perfect! Exactly what I was looking for. (Review #894),5,8,36,1
+R000895,Excellent product! Works perfectly as described. (Review #895),4,26,29,1
+R000896,Outstanding quality! Will definitely buy again. (Review #896),5,28,34,1
+R000897,Love it! Great design and functionality. (Review #897),5,9,14,1
+R000898,Terrible product. Returned immediately. (Review #898),1,11,22,0
+R000899,Perfect fit and excellent quality. Very satisfied! (Review #899),5,14,38,1
+R000900,Very disappointed. Not worth the money at all. (Review #900),1,12,20,0
+R000901,Wonderful product! Would definitely recommend. (Review #901),5,21,35,1
+R000902,Very pleased with this purchase. Works great! (Review #902),5,11,23,1
+R000903,Moderate quality. Acceptable for the price. (Review #903),3,9,12,0
+R000904,Great value! Works better than expected. (Review #904),5,13,24,1
+R000905,Wonderful product! Would definitely recommend. (Review #905),5,29,31,1
+R000906,Not worth it at all. Very poor quality. (Review #906),1,3,10,0
+R000907,Perfect fit and excellent quality. Very satisfied! (Review #907),5,10,28,1
+R000908,Terrible product. Returned immediately. (Review #908),2,3,9,0
+R000909,Average product. Could be better. (Review #909),3,8,13,0
+R000910,Works as expected. No complaints. (Review #910),3,7,9,0
+R000911,Excellent build quality and very durable. (Review #911),5,20,25,1
+R000912,Fair quality. Nothing to write home about. (Review #912),3,7,15,0
+R000913,Poor quality product. Would not recommend. (Review #913),3,10,21,0
+R000914,Amazing value for money. Very satisfied with my purchase. (Review #914),4,29,37,1
+R000915,Excellent! No complaints at all. Very happy! (Review #915),4,26,29,1
+R000916,Fantastic product! Exceeded my expectations completely. (Review #916),5,24,27,1
+R000917,Complete waste of money. Do not buy! (Review #917),1,14,14,0
+R000918,Superb product with excellent customer service. (Review #918),5,17,39,1
+R000919,Superb product with excellent customer service. (Review #919),5,19,31,1
+R000920,Perfect fit and excellent quality. Very satisfied! (Review #920),5,20,21,1
+R000921,Horrible product. Do not recommend to anyone. (Review #921),2,12,13,0
+R000922,Great value! Works better than expected. (Review #922),4,25,38,1
+R000923,Perfect fit and excellent quality. Very satisfied! (Review #923),5,24,38,1
+R000924,Standard product. Does what it should. (Review #924),3,5,19,0
+R000925,Excellent! No complaints at all. Very happy! (Review #925),4,29,32,1
+R000926,Product is okay. Nothing special but works. (Review #926),3,5,7,0
+R000927,Not worth it at all. Very poor quality. (Review #927),1,14,14,0
+R000928,Terrible customer service and poor product quality. (Review #928),1,13,24,0
+R000929,Superb product with excellent customer service. (Review #929),4,23,33,1
+R000930,Perfect fit and excellent quality. Very satisfied! (Review #930),4,25,29,1
+R000931,Very poor quality. Fell apart within a week. (Review #931),1,5,9,0
+R000932,Very unhappy with this purchase. Poor quality. (Review #932),2,8,24,0
+R000933,Love it! Great design and functionality. (Review #933),4,25,27,1
+R000934,Superb product with excellent customer service. (Review #934),5,21,26,1
+R000935,Very poor quality. Fell apart within a week. (Review #935),1,5,9,0
+R000936,Decent product for the price. (Review #936),3,7,16,0
+R000937,Decent product for the price. (Review #937),3,3,15,0
+R000938,Perfect fit and excellent quality. Very satisfied! (Review #938),5,27,38,1
+R000939,Standard product. Does what it should. (Review #939),3,5,7,0
+R000940,Absolutely love this product! Exceeded all my expectations. (Review #940),4,20,27,1
+R000941,Highly recommend this to everyone. Top quality! (Review #941),4,20,37,1
+R000942,Moderate quality. Acceptable for the price. (Review #942),3,8,15,0
+R000943,Great product at a reasonable price. (Review #943),5,6,8,1
+R000944,Fantastic product! Exceeded my expectations completely. (Review #944),5,24,39,1
+R000945,Wonderful product! Would definitely recommend. (Review #945),5,9,11,1
+R000946,Not worth it at all. Very poor quality. (Review #946),2,2,13,0
+R000947,Standard product. Does what it should. (Review #947),3,8,9,0
+R000948,Average quality. Gets the job done. (Review #948),3,5,16,0
+R000949,It's okay. Meets basic requirements. (Review #949),3,9,15,0
+R000950,Great quality and fast shipping. Highly recommend! (Review #950),4,25,33,1
+R000951,Decent product for the price. (Review #951),3,7,11,0
+R000952,Terrible quality. Broke after one day of use. (Review #952),1,12,21,0
+R000953,Excellent! No complaints at all. Very happy! (Review #953),5,29,33,1
+R000954,Amazing value for money. Very satisfied with my purchase. (Review #954),5,15,30,1
+R000955,Excellent product! Works perfectly as described. (Review #955),5,25,36,1
+R000956,Fair quality. Nothing to write home about. (Review #956),3,8,10,0
+R000957,Fantastic product! Exceeded my expectations completely. (Review #957),5,21,28,1
+R000958,Horrible experience. Product stopped working immediately. (Review #958),1,4,8,0
+R000959,Excellent build quality and very durable. (Review #959),5,9,17,1
+R000960,Average quality. Gets the job done. (Review #960),3,2,9,0
+R000961,Love it! Great design and functionality. (Review #961),5,16,22,1
+R000962,Superb product with excellent customer service. (Review #962),4,26,37,1
+R000963,Moderate quality. Acceptable for the price. (Review #963),3,8,17,0
+R000964,Very pleased with this purchase. Works great! (Review #964),4,24,32,1
+R000965,Terrible customer service and poor product quality. (Review #965),3,0,0,0
+R000966,Fantastic product! Exceeded my expectations completely. (Review #966),5,25,39,1
+R000967,Very poor quality. Fell apart within a week. (Review #967),3,7,21,0
+R000968,Excellent build quality and very durable. (Review #968),4,21,36,1
+R000969,Outstanding quality! Will definitely buy again. (Review #969),5,18,32,1
+R000970,Very pleased with this purchase. Works great! (Review #970),5,17,33,1
+R000971,Best purchase I've made this year. Worth every penny! (Review #971),4,9,30,1
+R000972,Great quality and fast shipping. Highly recommend! (Review #972),4,9,34,1
+R000973,Outstanding quality! Will definitely buy again. (Review #973),5,22,39,1
+R000974,Great product at a reasonable price. (Review #974),5,11,22,1
+R000975,Wonderful product! Would definitely recommend. (Review #975),5,19,30,1
+R000976,Poor quality product. Would not recommend. (Review #976),1,3,5,0
+R000977,Amazing product! Fast delivery and well packaged. (Review #977),4,28,28,1
+R000978,Average quality. Gets the job done. (Review #978),3,2,4,0
+R000979,Excellent build quality and very durable. (Review #979),5,18,22,1
+R000980,Very pleased with this purchase. Works great! (Review #980),4,12,38,1
+R000981,Amazing product! Fast delivery and well packaged. (Review #981),4,17,29,1
+R000982,Poor quality product. Would not recommend. (Review #982),1,7,21,0
+R000983,Worst purchase ever. Total disappointment. (Review #983),1,1,8,0
+R000984,Highly recommend this to everyone. Top quality! (Review #984),5,14,38,1
+R000985,Fantastic product! Exceeded my expectations completely. (Review #985),5,22,26,1
+R000986,Not as described. Very misleading product page. (Review #986),2,10,23,0
+R000987,Amazing value for money. Very satisfied with my purchase. (Review #987),4,28,37,1
+R000988,Highly recommend this to everyone. Top quality! (Review #988),5,27,32,1
+R000989,Great value! Works better than expected. (Review #989),4,13,17,1
+R000990,Average product. Could be better. (Review #990),3,9,16,0
+R000991,Best purchase I've made this year. Worth every penny! (Review #991),5,15,31,1
+R000992,Complete waste of money. Do not buy! (Review #992),1,2,6,0
+R000993,Fair quality. Nothing to write home about. (Review #993),3,7,9,0
+R000994,Decent product for the price. (Review #994),3,7,13,0
+R000995,Fantastic product! Exceeded my expectations completely. (Review #995),4,16,38,1
+R000996,Great value! Works better than expected. (Review #996),4,13,21,1
+R000997,Wonderful product! Would definitely recommend. (Review #997),5,9,23,1
+R000998,Great quality and fast shipping. Highly recommend! (Review #998),4,20,34,1
+R000999,Terrible product. Returned immediately. (Review #999),2,13,22,0
+R001000,Very happy with this purchase. Great features! (Review #1000),4,7,16,1
